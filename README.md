@@ -126,6 +126,14 @@ external networks (09 Chainlink Automation/VRF, 20 Chainlink CCIP, 21 the
 relayer bridge) document where every address and ID comes from and read
 them from environment variables.
 
+## Projects
+
+Standalone practical projects, each with its own Foundry setup:
+
+| Project | What it covers |
+|---------|----------------|
+| [Escrow smart contract using upgradeable proxy](projects/escrow-upgradeable-proxy/) | Buyer / seller / arbitrator escrow (create, deposit, accept, release, dispute, resolve, refund) behind an OpenZeppelin UUPS proxy, deployed with Foundry and upgraded live from V1 to V2 — 21 tests |
+
 ## Notes
 
 - Solidity `0.8.26`, optimizer on (200 runs), MIT licensed.
