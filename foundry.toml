@@ -1,0 +1,21 @@
+# Foundry configuration for the Blockchain Assignments repository.
+#
+# Every assignment lives in its own folder under `assignments/`, with its
+# contracts in `src/`, its tests in `test/` and its deployment scripts in
+# `script/`. Pointing Foundry at `assignments/` for all three lets a single
+# `forge test` compile and run the whole course, while
+# `forge test --match-path "assignments/02-*/test/*"` runs one assignment.
+[profile.default]
+src = "assignments"
+test = "assignments"
+script = "assignments"
+out = "out"
+libs = ["lib"]
+solc_version = "0.8.26"
+optimizer = true
+optimizer_runs = 200
+
+[fmt]
+line_length = 120
+tab_width = 4
+bracket_spacing = false

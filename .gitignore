@@ -1,0 +1,21 @@
+# Foundry build output and caches
+out/
+cache/
+
+# Broadcast logs can contain deployment details for a specific network.
+# Keep the folder structure, ignore the run files themselves.
+broadcast/*/31337/
+broadcast/**/dry-run/
+
+# Secrets and local configuration — never commit these
+.env
+.env.*
+
+# Dependencies are not vendored; this project compiles with no external
+# Solidity libraries, so lib/ only ever holds local experiments.
+lib/
+
+# Editor and operating-system files
+.DS_Store
+.vscode/
+.idea/
