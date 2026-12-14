@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1325" height="604" viewBox="0 0 1325 604" font-family="DejaVu Sans Mono, monospace" font-size="25">
+<rect width="1325" height="604" fill="#0d1117"/>
+<rect width="1325" height="56" fill="#161b22"/>
+<circle cx="38" cy="28" r="10" fill="#ff5f56"/>
+<circle cx="74" cy="28" r="10" fill="#ffbd2e"/>
+<circle cx="110" cy="28" r="10" fill="#27c93f"/>
+<text x="140" y="37" fill="#e6edf3" font-weight="bold">Screenshot 3 — Upgrade live proxy V1 to V2 (same address, funds preserved)</text>
+<text x="36" y="107" fill="#e6edf3" xml:space="preserve">$ PROXY_ADDRESS=$PROXY forge script script/UpgradeEscrow.s.sol \</text>
+<text x="36" y="145" fill="#e6edf3" xml:space="preserve">    --rpc-url http://127.0.0.1:8545 --private-key &lt;owner&gt; --broadcast</text>
+<text x="36" y="221" fill="#d29922" xml:space="preserve">== Logs ==</text>
+<text x="36" y="259" fill="#58a6ff" xml:space="preserve">  Proxy: 0xe7f1725E7734CE288F8367e1Bb143E90bb3F0512</text>
+<text x="36" y="297" fill="#e6edf3" xml:space="preserve">  Version before upgrade: 1</text>
+<text x="36" y="335" fill="#e6edf3" xml:space="preserve">  Escrows before upgrade: 1</text>
+<text x="36" y="373" fill="#e6edf3" xml:space="preserve">  EscrowV2 implementation: 0xDc64a140Aa3E981100a9becA4E685f962f0cF6C9</text>
+<text x="36" y="411" fill="#3fb950" xml:space="preserve">  Version after upgrade: 2</text>
+<text x="36" y="449" fill="#3fb950" xml:space="preserve">  Escrows after upgrade: 1</text>
+<text x="36" y="525" fill="#3fb950" xml:space="preserve">ONCHAIN EXECUTION COMPLETE &amp; SUCCESSFUL.</text>
+<text x="36" y="563" fill="#58a6ff" xml:space="preserve">proxy balance after upgrade: 2000000000000000000 wei  (2 ETH still held)</text>
+<rect width="1324" height="603" fill="none" stroke="#30363d" stroke-width="2"/>
+</svg>

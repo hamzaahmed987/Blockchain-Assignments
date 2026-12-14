@@ -165,6 +165,26 @@ A complete recorded run of exactly these steps (addresses, transaction
 hashes, balances before/after upgrade) is in
 [docs/deployment-log.md](docs/deployment-log.md).
 
+## Screenshots
+
+Successful deployment and transactions from the recorded local run
+(PNG versions in [docs/screenshots/](docs/screenshots/)):
+
+**1. Deploy EscrowV1 behind the UUPS proxy**
+![Deploy V1 proxy](docs/screenshots/01-deploy-v1-proxy.svg)
+
+**2. Create escrow, deposit 2 ETH, seller accepts**
+![Create deposit accept](docs/screenshots/02-create-deposit-accept.svg)
+
+**3. Upgrade the live proxy V1 → V2 — same address, funds preserved**
+![Upgrade to V2](docs/screenshots/03-upgrade-to-v2.svg)
+
+**4. V2 feature (escrow title) and release funds to the seller**
+![V2 title and release](docs/screenshots/04-v2-title-and-release.svg)
+
+**5. Test suite — 21 passed, 0 failed**
+![Tests](docs/screenshots/05-tests-21-passed.svg)
+
 ## Objective covered
 
 Escrow smart contracts and fund management (roles, states, disputes,

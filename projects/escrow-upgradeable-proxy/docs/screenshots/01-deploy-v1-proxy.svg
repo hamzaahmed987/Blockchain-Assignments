@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1230" height="490" viewBox="0 0 1230 490" font-family="DejaVu Sans Mono, monospace" font-size="25">
+<rect width="1230" height="490" fill="#0d1117"/>
+<rect width="1230" height="56" fill="#161b22"/>
+<circle cx="38" cy="28" r="10" fill="#ff5f56"/>
+<circle cx="74" cy="28" r="10" fill="#ffbd2e"/>
+<circle cx="110" cy="28" r="10" fill="#27c93f"/>
+<text x="140" y="37" fill="#e6edf3" font-weight="bold">Screenshot 1 — Deploy EscrowV1 behind UUPS proxy (Foundry + Anvil)</text>
+<text x="36" y="107" fill="#e6edf3" xml:space="preserve">$ forge script script/DeployEscrow.s.sol --rpc-url http://127.0.0.1:8545 \</text>
+<text x="36" y="145" fill="#e6edf3" xml:space="preserve">    --private-key &lt;anvil-account-0&gt; --broadcast</text>
+<text x="36" y="221" fill="#d29922" xml:space="preserve">== Logs ==</text>
+<text x="36" y="259" fill="#e6edf3" xml:space="preserve">  EscrowV1 implementation:        0x5FbDB2315678afecb367f032d93F642f64180aa3</text>
+<text x="36" y="297" fill="#58a6ff" xml:space="preserve">  Escrow proxy (use this address): 0xe7f1725E7734CE288F8367e1Bb143E90bb3F0512</text>
+<text x="36" y="335" fill="#e6edf3" xml:space="preserve">  Owner (upgrade authority):       0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266</text>
+<text x="36" y="373" fill="#3fb950" xml:space="preserve">  Version: 1</text>
+<text x="36" y="449" fill="#3fb950" xml:space="preserve">ONCHAIN EXECUTION COMPLETE &amp; SUCCESSFUL.</text>
+<rect width="1229" height="489" fill="none" stroke="#30363d" stroke-width="2"/>
+</svg>

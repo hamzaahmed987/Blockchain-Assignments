@@ -30,14 +30,14 @@ Buyer = Anvil account 0, seller = account 1
 ```bash
 cast send $PROXY "createEscrow(address,address,uint256,uint256)" \
   $SELLER $ARBITRATOR 2000000000000000000 $DEADLINE --rpc-url $RPC --private-key $BUYER_KEY
-# status 1 (success), tx 0x16f54021ec6c7e2e022176de5fea7176b02bb032193f2d059b1f906f9ebb6876
+# status 1 (success), tx 0x9cc234f6b02ad4acf4b35ade4f22951ad684a6f2171365da3d463d3dc556d8b1
 
 cast send $PROXY "depositFunds(uint256)" 1 --value 2ether \
   --rpc-url $RPC --private-key $BUYER_KEY
-# status 1 (success), tx 0x61d826e049071fb01306cfc41ed4fbf2c38680b8ff379732967a4e77da9e64eb
+# status 1 (success), tx 0x8a0da8da6a0320322dcb9a7a0ea93c6f676a6ff792a05251d2a2e2382876a244
 
 cast send $PROXY "acceptEscrow(uint256)" 1 --rpc-url $RPC --private-key $SELLER_KEY
-# status 1 (success), tx 0xc4111e2ad4c08c61b81ed1a844661cf15b6ebba54b298d222ad7f095ed89b5f3
+# status 1 (success), tx 0x077fb84fa09d7a4966f34c3ee76c613bf6ad6103290adeec868ce924dec03ac7
 ```
 
 State at this point: `version() = 1`, proxy balance = `2000000000000000000`
@@ -72,7 +72,7 @@ cast send $PROXY "setEscrowTitle(uint256,string)" 1 "Laptop purchase" \
 # status 1 (success); escrowTitles(1) = "Laptop purchase"
 
 cast send $PROXY "releaseFunds(uint256)" 1 --rpc-url $RPC --private-key $BUYER_KEY
-# status 1 (success); seller balance = 10001999974385286246810 wei
+# status 1 (success); seller balance = 10001999977586505850350 wei
 # (10,000 ETH starting balance + 2 ETH escrow, minus gas)
 ```
 

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1381" height="680" viewBox="0 0 1381 680" font-family="DejaVu Sans Mono, monospace" font-size="25">
+<rect width="1381" height="680" fill="#0d1117"/>
+<rect width="1381" height="56" fill="#161b22"/>
+<circle cx="38" cy="28" r="10" fill="#ff5f56"/>
+<circle cx="74" cy="28" r="10" fill="#ffbd2e"/>
+<circle cx="110" cy="28" r="10" fill="#27c93f"/>
+<text x="140" y="37" fill="#e6edf3" font-weight="bold">Screenshot 2 — Create escrow, deposit 2 ETH, seller accepts</text>
+<text x="36" y="107" fill="#e6edf3" xml:space="preserve">$ cast send $PROXY &quot;createEscrow(address,address,uint256,uint256)&quot; \</text>
+<text x="36" y="145" fill="#e6edf3" xml:space="preserve">    $SELLER $ARBITRATOR 2000000000000000000 $DEADLINE --private-key $BUYER_KEY</text>
+<text x="36" y="183" fill="#3fb950" xml:space="preserve">status               1 (success)</text>
+<text x="36" y="221" fill="#8b949e" xml:space="preserve">transactionHash      0x9cc234f6b02ad4acf4b35ade4f22951ad684a6f2171365da3d463d3dc556d8b1</text>
+<text x="36" y="297" fill="#e6edf3" xml:space="preserve">$ cast send $PROXY &quot;depositFunds(uint256)&quot; 1 --value 2ether --private-key $BUYER_KEY</text>
+<text x="36" y="335" fill="#3fb950" xml:space="preserve">status               1 (success)</text>
+<text x="36" y="373" fill="#8b949e" xml:space="preserve">transactionHash      0x8a0da8da6a0320322dcb9a7a0ea93c6f676a6ff792a05251d2a2e2382876a244</text>
+<text x="36" y="449" fill="#e6edf3" xml:space="preserve">$ cast send $PROXY &quot;acceptEscrow(uint256)&quot; 1 --private-key $SELLER_KEY</text>
+<text x="36" y="487" fill="#3fb950" xml:space="preserve">status               1 (success)</text>
+<text x="36" y="525" fill="#8b949e" xml:space="preserve">transactionHash      0x077fb84fa09d7a4966f34c3ee76c613bf6ad6103290adeec868ce924dec03ac7</text>
+<text x="36" y="601" fill="#e6edf3" xml:space="preserve">version: 1</text>
+<text x="36" y="639" fill="#58a6ff" xml:space="preserve">proxy balance: 2000000000000000000 wei  (2 ETH held in escrow)</text>
+<rect width="1380" height="679" fill="none" stroke="#30363d" stroke-width="2"/>
+</svg>

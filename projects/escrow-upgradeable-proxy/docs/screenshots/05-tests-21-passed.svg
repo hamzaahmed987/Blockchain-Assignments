@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1381" height="1098" viewBox="0 0 1381 1098" font-family="DejaVu Sans Mono, monospace" font-size="25">
+<rect width="1381" height="1098" fill="#0d1117"/>
+<rect width="1381" height="56" fill="#161b22"/>
+<circle cx="38" cy="28" r="10" fill="#ff5f56"/>
+<circle cx="74" cy="28" r="10" fill="#ffbd2e"/>
+<circle cx="110" cy="28" r="10" fill="#27c93f"/>
+<text x="140" y="37" fill="#e6edf3" font-weight="bold">Screenshot 5 — Foundry test suite: 21 passed, 0 failed</text>
+<text x="36" y="107" fill="#e6edf3" xml:space="preserve">$ forge test</text>
+<text x="36" y="183" fill="#d29922" xml:space="preserve">Ran 21 tests for test/Escrow.t.sol:EscrowTest</text>
+<text x="36" y="221" fill="#3fb950" xml:space="preserve">[PASS] test_BuyerCanCancelUnfundedEscrow() (gas: 263125)</text>
+<text x="36" y="259" fill="#3fb950" xml:space="preserve">[PASS] test_BuyerReclaimsAfterDeadlineIfSellerNeverAccepted() (gas: 351393)</text>
+<text x="36" y="297" fill="#3fb950" xml:space="preserve">[PASS] test_CannotReleaseTwice() (gas: 383780)</text>
+<text x="36" y="335" fill="#3fb950" xml:space="preserve">[PASS] test_CreateEscrowRejectsSamePartyAndBadInput() (gas: 137252)</text>
+<text x="36" y="373" fill="#3fb950" xml:space="preserve">[PASS] test_CreateEscrowStoresAllRoles() (gas: 218681)</text>
+<text x="36" y="411" fill="#3fb950" xml:space="preserve">[PASS] test_DepositFundsHoldsMoneyInProxy() (gas: 277325)</text>
+<text x="36" y="449" fill="#3fb950" xml:space="preserve">[PASS] test_DepositRejectsWrongAmountAndWrongPerson() (gas: 278291)</text>
+<text x="36" y="487" fill="#3fb950" xml:space="preserve">[PASS] test_DisputeResolvedForBuyerRefundsBuyer() (gas: 412229)</text>
+<text x="36" y="525" fill="#3fb950" xml:space="preserve">[PASS] test_DisputeResolvedForSellerPaysSeller() (gas: 445867)</text>
+<text x="36" y="563" fill="#3fb950" xml:space="preserve">[PASS] test_FullHappyPathPaysSeller() (gas: 410133)</text>
+<text x="36" y="601" fill="#3fb950" xml:space="preserve">[PASS] test_ImplementationCannotBeInitializedDirectly() (gas: 34233)</text>
+<text x="36" y="639" fill="#3fb950" xml:space="preserve">[PASS] test_OnlyArbitratorResolvesAndDisputeFreezesFunds() (gas: 405261)</text>
+<text x="36" y="677" fill="#3fb950" xml:space="preserve">[PASS] test_OnlyOwnerCanUpgrade() (gas: 1960806)</text>
+<text x="36" y="715" fill="#3fb950" xml:space="preserve">[PASS] test_OnlySellerCanAcceptAndOnlyBuyerCanRelease() (gas: 359013)</text>
+<text x="36" y="753" fill="#3fb950" xml:space="preserve">[PASS] test_ProxyCannotBeInitializedTwice() (gas: 39271)</text>
+<text x="36" y="791" fill="#3fb950" xml:space="preserve">[PASS] test_ProxyStartsAtVersion1WithOwner() (gas: 46099)</text>
+<text x="36" y="829" fill="#3fb950" xml:space="preserve">[PASS] test_SellerCanRefundBuyerVoluntarily() (gas: 331082)</text>
+<text x="36" y="867" fill="#3fb950" xml:space="preserve">[PASS] test_StrangerCannotRaiseDispute() (gas: 286937)</text>
+<text x="36" y="905" fill="#3fb950" xml:space="preserve">[PASS] test_UnknownEscrowReverts() (gas: 17346)</text>
+<text x="36" y="943" fill="#3fb950" xml:space="preserve">[PASS] test_UpgradeToV2PreservesEscrowFundsAndState() (gas: 2370282)</text>
+<text x="36" y="981" fill="#3fb950" xml:space="preserve">[PASS] test_V2NewFeaturesWorkAfterUpgrade() (gas: 2398986)</text>
+<text x="36" y="1057" fill="#3fb950" xml:space="preserve">Suite result: ok. 21 passed; 0 failed; 0 skipped; finished in 18.89ms (6.71ms CPU time)</text>
+<rect width="1380" height="1097" fill="none" stroke="#30363d" stroke-width="2"/>
+</svg>
