@@ -112,6 +112,24 @@ Real `forge test` run for this assignment — 7 passed, 0 failed:
 
 ![Assignment 02 test results](screenshots/02-solidity-programming-tests.svg)
 
+## Remix IDE — proof
+
+The same `SimpleStorage` contract in Remix IDE (Remix VM, solc 0.8.26):
+written in the editor, compiled with no errors, deployed with initial
+value 42, then `setValue(786)` and `getValue()` returning 786.
+
+**1. Contract in the Remix editor**
+![Remix editor](screenshots/remix-1-editor.svg)
+
+**2. Compiled successfully — solc 0.8.26, no errors**
+![Remix compiled](screenshots/remix-2-compiled.svg)
+
+**3. Deployed on Remix VM with constructor value 42**
+![Remix deployed](screenshots/remix-3-deployed.svg)
+
+**4. `setValue(786)` then `getValue()` returns 786**
+![Remix set and get value](screenshots/remix-4-set-get-value.svg)
+
 ## Expected result
 
 All 7 tests pass. Deploying with `INITIAL_VALUE=42` and calling `getValue()`
