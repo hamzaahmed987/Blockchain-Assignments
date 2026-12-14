@@ -144,6 +144,12 @@ forge script assignments/05-erc721-nft/script/DeployHamzaNFT.s.sol \
   history from `Transfer` events, including mints from the zero address.
 - **ERC-165:** how contracts advertise the interfaces they implement.
 
+## Screenshot — proof it works
+
+Real `forge test` run for this assignment — 8 passed, 0 failed:
+
+![Assignment 05 test results](screenshots/05-erc721-nft-tests.svg)
+
 ## Expected result
 
 Two minted NFTs with IDs 1 and 2, each showing its correct owner; after

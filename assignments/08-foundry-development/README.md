@@ -232,6 +232,12 @@ cast call <DEPLOYED_ADDRESS> "number()(uint256)" --rpc-url "$SEPOLIA_RPC_URL"
 - **Etherscan verification:** `--verify` publishes the source code against
   the deployed bytecode so anyone can read and interact with the contract.
 
+## Screenshot — proof it works
+
+Real `forge test` run for this assignment — 7 passed, 0 failed:
+
+![Assignment 08 test results](screenshots/08-foundry-development-tests.svg)
+
 ## Expected result
 
 `forge build` compiles cleanly; all 7 tests pass, including the

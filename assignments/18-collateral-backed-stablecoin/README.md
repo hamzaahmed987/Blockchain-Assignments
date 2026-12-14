@@ -96,6 +96,12 @@ cast send $FEED "updateAnswer(int256)" 90000000000 --rpc-url $RPC_URL --account 
 cast call $ENGINE "getHealthFactor(address)(uint256)" $MY_ADDRESS --rpc-url $RPC_URL
 ```
 
+## Screenshot — proof it works
+
+Real `forge test` run for this assignment — 12 passed, 0 failed:
+
+![Assignment 18 test results](screenshots/18-collateral-backed-stablecoin-tests.svg)
+
 ## Key concepts learned
 
 - Overcollateralization as the peg mechanism: the stablecoin is safe because debt is always worth less than the collateral behind it, with a 2× buffer.

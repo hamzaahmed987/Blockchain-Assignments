@@ -87,6 +87,12 @@ Expected result: **9 tests passed**. (The selectors 111 and 222 in the tests are
    cast call $DEST_TOKEN "balanceOf(address)(uint256)" $MY_ADDRESS --rpc-url $DESTINATION_RPC_URL
    ```
 
+## Screenshot — proof it works
+
+Real `forge test` run for this assignment — 9 passed, 0 failed:
+
+![Assignment 20 test results](screenshots/20-chainlink-ccip-bridge-tests.svg)
+
 ## Key concepts learned
 
 - CCIP's division of labour: routers as entry/exit points, token pools for token mechanics, the oracle network plus risk-management layer for cross-chain attestation.

@@ -139,6 +139,12 @@ cast send $WETH "withdraw(uint256)" 500000000000000000 \
 - Checks-effects-interactions in `withdraw` to prevent re-entrant double-withdrawals, and sending ETH with `call` instead of `transfer`.
 - A complete ERC-20 implementation: balances, allowances, unlimited approvals, mint/burn `Transfer` events, and descriptive custom errors.
 
+## Screenshot — proof it works
+
+Real `forge test` run for this assignment — 10 passed, 0 failed:
+
+![Assignment 17 test results](screenshots/17-wrapped-ethereum-tests.svg)
+
 ## Expected result
 
 All 10 tests pass. Depositing ETH mints an equal amount of WETH, plain

@@ -123,6 +123,12 @@ In a real dApp the signature comes from the wallet's typed-data prompt
 version: "1", chainId, verifyingContract}` and the `Payment` type
 definition; the contract side is exactly what is built here.
 
+## Screenshot — proof it works
+
+Real `forge test` run for this assignment — 7 passed, 0 failed:
+
+![Assignment 12 test results](screenshots/12-eip712-typed-data-tests.svg)
+
 ## Key concepts learned
 
 - **Typed structured data:** signing structs instead of opaque text, so

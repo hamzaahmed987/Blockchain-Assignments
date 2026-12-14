@@ -131,6 +131,12 @@ cast call "$TOKEN_ADDRESS" "balanceOf(address)(uint256)" \
   "$RECIPIENT_ADDRESS" --rpc-url "$SEPOLIA_RPC_URL"
 ```
 
+## Screenshot — proof it works
+
+Real `forge test` run for this assignment — 10 passed, 0 failed:
+
+![Assignment 13 test results](screenshots/13-eip3009-transfer-with-authorization-tests.svg)
+
 ## Key concepts learned
 
 - **Gasless transfers:** separating authorisation (a free off-chain

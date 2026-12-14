@@ -170,6 +170,12 @@ cast send $PROXY "decrement()" --rpc-url $RPC_URL --private-key $PRIVATE_KEY
 - Storage-layout discipline across versions: inherit, never reorder, only append.
 - Access control on upgrades and atomic migration calls via `upgradeToAndCall`.
 
+## Screenshot — proof it works
+
+Real `forge test` run for this assignment — 10 passed, 0 failed:
+
+![Assignment 16 test results](screenshots/16-uups-upgradeable-proxy-tests.svg)
+
 ## Expected result
 
 All 10 tests pass. The counter runs as V1 behind the proxy, upgrades to V2

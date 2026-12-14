@@ -119,6 +119,12 @@ cast send "$WALLET_ADDRESS" "executeTransaction(uint256)" 0 \
   --rpc-url "$SEPOLIA_RPC_URL" --private-key "$OWNER_1_KEY"
 ```
 
+## Screenshot — proof it works
+
+Real `forge test` run for this assignment — 12 passed, 0 failed:
+
+![Assignment 10 test results](screenshots/10-multisignature-wallet-tests.svg)
+
 ## Key concepts learned
 
 - **Threshold security:** m-of-n approval spreads trust across people and

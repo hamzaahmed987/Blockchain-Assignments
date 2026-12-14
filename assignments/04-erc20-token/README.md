@@ -149,6 +149,12 @@ cast send "$TOKEN" "transferFrom(address,address,uint256)" \
 - Fixed supply minted in the constructor, with the mint recorded as a
   `Transfer` from the zero address.
 
+## Screenshot — proof it works
+
+Real `forge test` run for this assignment — 15 passed, 0 failed:
+
+![Assignment 04 test results](screenshots/04-erc20-token-tests.svg)
+
 ## Expected result
 
 All 15 tests pass. The deployer starts with the full 1,000,000 HAMZA supply;

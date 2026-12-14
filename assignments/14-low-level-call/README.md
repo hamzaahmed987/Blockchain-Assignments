@@ -149,6 +149,12 @@ cast send $CALLER "callAlwaysRevertsOrRevert(address,uint256)" $TARGET 55 \
 - Forwarding ETH with `call{value: ...}`, payable target functions, and `receive()` for plain transfers.
 - Why `call` is the recommended way for a contract to send ETH (it forwards all remaining gas, unlike `transfer`/`send`).
 
+## Screenshot — proof it works
+
+Real `forge test` run for this assignment — 9 passed, 0 failed:
+
+![Assignment 14 test results](screenshots/14-low-level-call-tests.svg)
+
 ## Expected result
 
 All 9 tests pass. Contract A reliably updates contract B's storage through

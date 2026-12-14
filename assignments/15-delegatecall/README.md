@@ -134,6 +134,12 @@ cast call $LOGIC "value()(uint256)" --rpc-url $RPC_URL         # 7
 - Extra caller variables must be appended after the mirrored layout.
 - Delegatecall is the foundation of libraries and upgradeable proxies (used for real in Assignment 16).
 
+## Screenshot — proof it works
+
+Real `forge test` run for this assignment — 5 passed, 0 failed:
+
+![Assignment 15 test results](screenshots/15-delegatecall-tests.svg)
+
 ## Expected result
 
 All 5 tests pass. Calling `A.delegateSetValue(42)` sets `A.value` to 42 and

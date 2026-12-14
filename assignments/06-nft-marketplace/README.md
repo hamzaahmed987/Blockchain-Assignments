@@ -153,6 +153,12 @@ forge script assignments/06-nft-marketplace/script/DeployNftMarketplace.s.sol \
 - **Wiring order:** resolving the circular dependency between marketplace
   and NFT with a one-time `setMarketplace` call after deployment.
 
+## Screenshot — proof it works
+
+Real `forge test` run for this assignment — 6 passed, 0 failed:
+
+![Assignment 06 test results](screenshots/06-nft-marketplace-tests.svg)
+
 ## Expected result
 
 A student who approves exactly 5 ClassTokens and calls `buyNft()` ends with

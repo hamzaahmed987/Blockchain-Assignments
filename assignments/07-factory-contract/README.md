@@ -171,6 +171,12 @@ forge script assignments/07-factory-contract/script/DeployProjectFactory.s.sol \
 - **Ownership handover:** the factory wires the project, then gives control
   to the creator and keeps none for itself.
 
+## Screenshot — proof it works
+
+Real `forge test` run for this assignment — 6 passed, 0 failed:
+
+![Assignment 07 test results](screenshots/07-factory-contract-tests.svg)
+
 ## Expected result
 
 One `createProject` transaction produces a working token (supply held by the

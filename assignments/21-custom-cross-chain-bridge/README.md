@@ -98,6 +98,12 @@ cast call $DEST_BRIDGE "isProcessed(bytes32)(bool)" $TRANSFER_ID --rpc-url $DEST
 
 In production the relayer is a small backend service doing steps 2–3 automatically: subscribe to `BridgeTransferInitiated`, wait for the configured confirmation depth, submit `processTransfer`, and persist processed ids so restarts resume cleanly.
 
+## Screenshot — proof it works
+
+Real `forge test` run for this assignment — 9 passed, 0 failed:
+
+![Assignment 21 test results](screenshots/21-custom-cross-chain-bridge-tests.svg)
+
 ## Key concepts learned
 
 - Burn-and-mint bridging and supply conservation across chains.

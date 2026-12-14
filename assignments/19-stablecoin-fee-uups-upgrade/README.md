@@ -104,6 +104,12 @@ cast send $PROXY "mintDsc(uint256)" 100000000000000000000 --rpc-url $RPC_URL --a
 cast call $STABLECOIN "balanceOf(address)(uint256)" $TREASURY --rpc-url $RPC_URL
 ```
 
+## Screenshot — proof it works
+
+Real `forge test` run for this assignment — 10 passed, 0 failed:
+
+![Assignment 19 test results](screenshots/19-stablecoin-fee-uups-upgrade-tests.svg)
+
 ## Key concepts learned
 
 - UUPS mechanics: ERC-1967 slot, delegatecall state separation, `proxiableUUID`, and why the upgrade function living in the implementation demands the compatibility check.

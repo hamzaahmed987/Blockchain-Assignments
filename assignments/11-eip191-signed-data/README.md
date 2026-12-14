@@ -118,6 +118,12 @@ cast call "$VERIFIER_ADDRESS" "verify(address,string,bytes)(bool)" \
 # true
 ```
 
+## Screenshot — proof it works
+
+Real `forge test` run for this assignment — 7 passed, 0 failed:
+
+![Assignment 11 test results](screenshots/11-eip191-signed-data-tests.svg)
+
 ## Key concepts learned
 
 - **Digital signatures as identity:** a signature proves control of a

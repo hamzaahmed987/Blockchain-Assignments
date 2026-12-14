@@ -312,6 +312,12 @@ described above.
 - Reading state is a free local call; changing state is a signed, mined,
   gas-paying transaction.
 
+## Diagram
+
+How a transaction travels from wallet to confirmed block:
+
+![Assignment 01 diagram](screenshots/01-blockchain-fundamentals-diagram.svg)
+
 ## Expected result
 
 After this assignment you can explain, end to end, how a payment moves from

@@ -106,6 +106,12 @@ cast call "$CONTRACT" "getValue()(uint256)" --rpc-url "$RPC_URL"
 - Calls vs transactions: reads are local and instant, writes are signed,
   mined, and paid for.
 
+## Screenshot — proof it works
+
+Real `forge test` run for this assignment — 7 passed, 0 failed:
+
+![Assignment 02 test results](screenshots/02-solidity-programming-tests.svg)
+
 ## Expected result
 
 All 7 tests pass. Deploying with `INITIAL_VALUE=42` and calling `getValue()`

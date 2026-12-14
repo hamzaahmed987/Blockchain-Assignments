@@ -150,6 +150,12 @@ After the interval passes, Automation triggers the draw, VRF answers, the
 winner is paid, and `getRoundNumber()` advances — the whole cycle with no
 human operator.
 
+## Screenshot — proof it works
+
+Real `forge test` run for this assignment — 14 passed, 0 failed:
+
+![Assignment 09 test results](screenshots/09-decentralized-lottery-tests.svg)
+
 ## Key concepts learned
 
 - **Pull payments with `transferFrom`:** approve-then-enter makes entry and

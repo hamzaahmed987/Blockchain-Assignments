@@ -120,6 +120,12 @@ cast send "$CONTRACT" "withdraw()" \
 - `receive()` vs `fallback()`: where plain and unmatched transfers land.
 - Custom errors with parameters: cheaper than strings, richer for debugging.
 
+## Screenshot — proof it works
+
+Real `forge test` run for this assignment — 14 passed, 0 failed:
+
+![Assignment 03 test results](screenshots/03-fund-me-tests.svg)
+
 ## Expected result
 
 All 14 tests pass. Funding 0.1 ETH records that amount against the funder
